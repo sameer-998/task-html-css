@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    background-image: url(https://img.freepik.com/free-photo/brown-concrete-wall-with-scratches-vector_53876-143109.jpg?semt=ais_hybrid&w=740&q=80);
+    /* background-repeat: no-repeat; */
+    color: white;
+
+
+}
+
+
+#header{
+    display: flex;justify-content: space-between;
+    background-color: rgb(154, 117, 117);
+    
+}
+#con{
+    display: flex;
+    gap: 40px;
+    /* text-decoration: none; */
+    margin-right: 60px;
+    margin-top: 10px;
+    font-weight: bold;
+
+    
+}
+#head1{
+    margin-left: 60px;
+    margin-top: 10px;
+}
+#con li{
+    text-decoration: none;
+}
+#one{
+    display: flex;justify-content: center;
+    margin-top: 200px;
+    font-weight: bolder;
+    text-align: center;
+}
+#two{
+    display: flex;justify-content: center;
+    color: orange;
+    font-size: x-large;
+}
+#three{
+    display: flex;justify-content: center;
+    text-align: center;
+    margin-top: 20px;
+}
+#four{
+   margin-left: 780px;
+    padding: 20px;
+    margin-top: 50px;
+    display: inline-block
+    
+    
+}
